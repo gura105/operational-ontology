@@ -423,5 +423,35 @@
     "date": "2026-11-22",
     "count": 26,
     "uniques": 15
+  },
+  {
+    "date": "2026-11-23",
+    "count": 52,
+    "uniques": 24
+  },
+  {
+    "date": "2026-11-24",
+    "count": 43,
+    "uniques": 29
+  },
+  {
+    "date": "2026-11-25",
+    "count": 59,
+    "uniques": 28
+  },
+  {
+    "date": "2026-11-26",
+    "count": 53,
+    "uniques": 30
+  },
+  {
+    "date": "2026-11-27",
+    "count": 68,
+    "uniques": 21
+  },
+  {
+    "date": "2026-11-28",
+    "count": 30,
+    "uniques": 14
   }
 ]

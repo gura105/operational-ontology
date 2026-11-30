@@ -658,5 +658,60 @@
         "uniques": 1
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "referrers": [
+      {
+        "referrer": "github.com",
+        "count": 77,
+        "uniques": 50
+      },
+      {
+        "referrer": "Google",
+        "count": 43,
+        "uniques": 36
+      },
+      {
+        "referrer": "t.co",
+        "count": 15,
+        "uniques": 8
+      },
+      {
+        "referrer": "teams.public.onecdn.static.microsoft",
+        "count": 8,
+        "uniques": 8
+      },
+      {
+        "referrer": "qiita.com",
+        "count": 8,
+        "uniques": 6
+      },
+      {
+        "referrer": "Bing",
+        "count": 7,
+        "uniques": 5
+      },
+      {
+        "referrer": "dataengineeringweekly.com",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "referrer": "zenn.dev",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "referrer": "linkedin.com",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "referrer": "note.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 ]
