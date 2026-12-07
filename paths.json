@@ -843,5 +843,70 @@
         "uniques": 4
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "paths": [
+      {
+        "path": "/gura105/operational-ontology",
+        "title": "Overview",
+        "count": 358,
+        "uniques": 231
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/docs/README.zh-CN.md",
+        "title": "/blob/main/docs/README.zh-CN.md",
+        "count": 77,
+        "uniques": 47
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/docs/README.ja.md",
+        "title": "/blob/main/docs/README.ja.md",
+        "count": 53,
+        "uniques": 33
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main",
+        "title": "/tree/main",
+        "count": 44,
+        "uniques": 19
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main/examples",
+        "title": "/tree/main/examples",
+        "count": 18,
+        "uniques": 12
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main/src",
+        "title": "/tree/main/src",
+        "count": 18,
+        "uniques": 8
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main/examples/orders",
+        "title": "/tree/main/examples/orders",
+        "count": 18,
+        "uniques": 6
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/examples/orders/ontology.ts",
+        "title": "/blob/main/examples/orders/ontology.ts",
+        "count": 14,
+        "uniques": 8
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/src/core.ts",
+        "title": "/blob/main/src/core.ts",
+        "count": 13,
+        "uniques": 8
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/.mcp.json",
+        "title": "/blob/main/.mcp.json",
+        "count": 11,
+        "uniques": 3
+      }
+    ]
   }
 ]

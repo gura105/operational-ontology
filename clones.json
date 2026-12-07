@@ -453,5 +453,45 @@
     "date": "2026-11-28",
     "count": 11,
     "uniques": 9
+  },
+  {
+    "date": "2026-11-29",
+    "count": 15,
+    "uniques": 7
+  },
+  {
+    "date": "2026-11-30",
+    "count": 28,
+    "uniques": 20
+  },
+  {
+    "date": "2026-12-01",
+    "count": 14,
+    "uniques": 14
+  },
+  {
+    "date": "2026-12-02",
+    "count": 27,
+    "uniques": 9
+  },
+  {
+    "date": "2026-12-03",
+    "count": 19,
+    "uniques": 15
+  },
+  {
+    "date": "2026-12-04",
+    "count": 18,
+    "uniques": 13
+  },
+  {
+    "date": "2026-12-05",
+    "count": 14,
+    "uniques": 12
+  },
+  {
+    "date": "2026-12-06",
+    "count": 18,
+    "uniques": 17
   }
 ]
