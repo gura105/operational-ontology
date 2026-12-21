@@ -973,5 +973,70 @@
         "uniques": 6
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "paths": [
+      {
+        "path": "/gura105/operational-ontology",
+        "title": "Overview",
+        "count": 339,
+        "uniques": 228
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/docs/README.zh-CN.md",
+        "title": "/blob/main/docs/README.zh-CN.md",
+        "count": 86,
+        "uniques": 59
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/docs/README.ja.md",
+        "title": "/blob/main/docs/README.ja.md",
+        "count": 48,
+        "uniques": 22
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main",
+        "title": "/tree/main",
+        "count": 21,
+        "uniques": 13
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main/examples",
+        "title": "/tree/main/examples",
+        "count": 16,
+        "uniques": 7
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main/src",
+        "title": "/tree/main/src",
+        "count": 12,
+        "uniques": 7
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/src/core.ts",
+        "title": "/blob/main/src/core.ts",
+        "count": 10,
+        "uniques": 8
+      },
+      {
+        "path": "/gura105/operational-ontology/tree/main/examples/orders",
+        "title": "/tree/main/examples/orders",
+        "count": 10,
+        "uniques": 6
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/examples/factory/README.md",
+        "title": "/blob/main/examples/factory/README.md",
+        "count": 9,
+        "uniques": 5
+      },
+      {
+        "path": "/gura105/operational-ontology/blob/main/docs/IMPLEMENTATION.ja.md",
+        "title": "/blob/main/docs/IMPLEMENTATION.ja.md",
+        "count": 9,
+        "uniques": 4
+      }
+    ]
   }
 ]

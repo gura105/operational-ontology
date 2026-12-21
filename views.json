@@ -528,5 +528,40 @@
     "date": "2026-12-13",
     "count": 37,
     "uniques": 23
+  },
+  {
+    "date": "2026-12-14",
+    "count": 53,
+    "uniques": 34
+  },
+  {
+    "date": "2026-12-15",
+    "count": 81,
+    "uniques": 47
+  },
+  {
+    "date": "2026-12-16",
+    "count": 29,
+    "uniques": 24
+  },
+  {
+    "date": "2026-12-17",
+    "count": 50,
+    "uniques": 26
+  },
+  {
+    "date": "2026-12-18",
+    "count": 105,
+    "uniques": 43
+  },
+  {
+    "date": "2026-12-19",
+    "count": 23,
+    "uniques": 17
+  },
+  {
+    "date": "2026-12-20",
+    "count": 23,
+    "uniques": 20
   }
 ]
