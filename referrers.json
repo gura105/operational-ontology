@@ -878,5 +878,60 @@
         "uniques": 2
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "referrers": [
+      {
+        "referrer": "Google",
+        "count": 55,
+        "uniques": 36
+      },
+      {
+        "referrer": "github.com",
+        "count": 52,
+        "uniques": 36
+      },
+      {
+        "referrer": "t.co",
+        "count": 10,
+        "uniques": 4
+      },
+      {
+        "referrer": "Bing",
+        "count": 9,
+        "uniques": 6
+      },
+      {
+        "referrer": "dataengineeringweekly.com",
+        "count": 8,
+        "uniques": 2
+      },
+      {
+        "referrer": "qiita.com",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "referrer": "note.com",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "referrer": "chatgpt.com",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "referrer": "DuckDuckGo",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "referrer": "com.linkedin.android",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 ]
